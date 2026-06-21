@@ -1,0 +1,166 @@
+{% extends "base.html" %}
+
+{% block title %}
+Marketplace
+{% endblock %}
+
+{% block content %}
+
+<div class="marketplace-page">
+
+    <div class="marketplace-header">
+
+        <div>
+            <h1>🌾 Farmer Marketplace</h1>
+            <p>
+                Buy and sell crops directly from farmers across India.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="search-section">
+
+        <form method="GET">
+
+            <input
+                type="text"
+                name="q"
+                placeholder="Search Wheat, Rice, Cotton, Maize..."
+            >
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="market-stats">
+
+        <div class="market-stat-card">
+            <h3>Active Listings</h3>
+            <h2>245</h2>
+        </div>
+
+        <div class="market-stat-card">
+            <h3>Farmers</h3>
+            <h2>1,284</h2>
+        </div>
+
+        <div class="market-stat-card">
+            <h3>Transactions</h3>
+            <h2>5,920</h2>
+        </div>
+
+        <div class="market-stat-card">
+            <h3>States Covered</h3>
+            <h2>28</h2>
+        </div>
+
+    </div>
+
+    <div class="crop-grid">
+
+        <div class="crop-card">
+
+            <span class="badge">
+                Verified Farmer
+            </span>
+
+            <h3>🌾 Wheat</h3>
+
+            <p>
+                Premium quality wheat harvested this season.
+            </p>
+
+            <div class="crop-meta">
+                <span>📦 120 Quintals</span>
+                <span>📍 Rajasthan</span>
+            </div>
+
+            <div class="crop-footer">
+                <h2>₹2500</h2>
+                <button>Contact Farmer</button>
+            </div>
+
+        </div>
+
+        <div class="crop-card">
+
+            <span class="badge">
+                Verified Farmer
+            </span>
+
+            <h3>🌾 Rice</h3>
+
+            <p>
+                Freshly harvested rice with high yield quality.
+            </p>
+
+            <div class="crop-meta">
+                <span>📦 90 Quintals</span>
+                <span>📍 Punjab</span>
+            </div>
+
+            <div class="crop-footer">
+                <h2>₹2200</h2>
+                <button>Contact Farmer</button>
+            </div>
+
+        </div>
+
+        <div class="crop-card">
+
+            <span class="badge">
+                Verified Farmer
+            </span>
+
+            <h3>🌿 Cotton</h3>
+
+            <p>
+                High-grade cotton available for bulk purchase.
+            </p>
+
+            <div class="crop-meta">
+                <span>📦 75 Quintals</span>
+                <span>📍 Gujarat</span>
+            </div>
+
+            <div class="crop-footer">
+                <h2>₹6500</h2>
+                <button>Contact Farmer</button>
+            </div>
+
+        </div>
+
+        <div class="crop-card">
+
+            <span class="badge">
+                Verified Farmer
+            </span>
+
+            <h3>🌽 Maize</h3>
+
+            <p>
+                Export-quality maize from local farmers.
+            </p>
+
+            <div class="crop-meta">
+                <span>📦 150 Quintals</span>
+                <span>📍 Uttar Pradesh</span>
+            </div>
+
+            <div class="crop-footer">
+                <h2>₹1900</h2>
+                <button>Contact Farmer</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

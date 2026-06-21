@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}
+Mandi Prices
+{% endblock %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h1>Mandi Prices</h1>
+
+    <form method="POST" class="search-form">
+
+        <input
+            type="text"
+            name="crop"
+            placeholder="Search Wheat, Rice, Cotton..."
+            required
+        >
+
+        <button type="submit">
+            Search
+        </button>
+
+    </form>
+
+    {% if results %}
+
+    <div class="table-container">
+
+        <table class="mandi-table">
+
+            <thead>
+
+                <tr>
+                    <th>Commodity</th>
+                    <th>State</th>
+                    <th>District</th>
+                    <th>Market</th>
+                    <th>Modal Price</th>
+                    <th>Date</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                {% for item in results %}
+
+                <tr>
+
+                    <td>{{ item.commodity }}</td>
+
+                    <td>{{ item.state }}</td>
+
+                    <td>{{ item.district }}</td>
+
+                    <td>{{ item.market }}</td>
+
+                    <td>₹{{ item.price }}</td>
+
+                    <td>{{ item.date }}</td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    {% elif request.method == "POST" %}
+
+    <div class="feature-card">
+
+        <h3>No Results Found</h3>
+
+        <p>
+            Try another crop name such as Wheat, Rice, Cotton, Maize, Onion or Potato.
+        </p>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}

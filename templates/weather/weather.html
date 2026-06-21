@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h1>Weather Dashboard</h1>
+
+    <form method="POST">
+
+        <input
+            type="text"
+            name="city"
+            placeholder="Enter City Name"
+            required
+        >
+
+        <button type="submit">
+            Get Weather
+        </button>
+
+    </form>
+
+    {% if weather %}
+
+    <div class="stats-grid">
+
+        <div class="stat-card">
+            <h3>City</h3>
+            <h2>{{ weather.city }}</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Temperature</h3>
+            <h2>{{ weather.temperature }} °C</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Humidity</h3>
+            <h2>{{ weather.humidity }} %</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Wind Speed</h3>
+            <h2>{{ weather.wind }} m/s</h2>
+        </div>
+
+    </div>
+
+    {% endif %}
+
+</div>
+
+{% endblock %}

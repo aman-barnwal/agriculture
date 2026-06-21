@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="dashboard-container">
+
+    <h1>Agriculture News</h1>
+
+    {% for article in articles %}
+
+    <div class="feature-card">
+
+        <h3>{{ article.title }}</h3>
+
+        <p>{{ article.description }}</p>
+
+        <a href="{{ article.url }}" target="_blank">
+            Read More
+        </a>
+
+    </div>
+
+    <br>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
